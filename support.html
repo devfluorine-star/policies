@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YT Outlier Radar — Support & Overview</title>
+  <style>
+    :root {
+      --text-primary: #111827;
+      --text-secondary: #4b5563;
+      --bg-page: #f9fafb;
+      --bg-card: #ffffff;
+      --border-color: #e5e7eb;
+      --accent: #dc2626;
+      --accent-hover: #b91c1c;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      color: var(--text-primary);
+      background-color: var(--bg-page);
+      padding: 2.5rem 1rem;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--bg-card);
+      padding: 2.5rem 3rem;
+      border-radius: 12px;
+      border: 1px solid var(--border-color);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.75rem;
+    }
+
+    h1 {
+      font-size: 1.875rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    .tagline {
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-top: 1.75rem;
+      margin-bottom: 0.75rem;
+    }
+
+    p {
+      color: var(--text-secondary);
+      margin-bottom: 1rem;
+    }
+
+    ul {
+      margin-left: 1.4rem;
+      margin-bottom: 1.25rem;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    strong {
+      color: var(--text-primary);
+    }
+
+    .faq-item {
+      margin-bottom: 1.1rem;
+    }
+
+    .faq-q {
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 0.2rem;
+    }
+
+    .contact-box {
+      margin-top: 2rem;
+      padding: 1.25rem 1.5rem;
+      background-color: #f3f4f6;
+      border-radius: 8px;
+      border: 1px solid var(--border-color);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-color);
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 1.5rem;
+      }
+      h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>YT Outlier Radar</h1>
+      <p class="tagline">Spot high-performing outlier videos and analyze content patterns directly on YouTube.</p>
+    </header>
+
+    <section>
+      <h2>Overview</h2>
+      <p>
+        <strong>YT Outlier Radar</strong> is a lightweight, local-first Chrome extension built for creators, researchers, and marketers. It calculates video performance relative to channel averages directly inside your browser—with zero external tracking.
+      </p>
+      <ul>
+        <li><strong>Local Outlier Detection:</strong> Quickly identify videos outperforming a channel's typical baseline.</li>
+        <li><strong>Bring Your Own Key (BYOK):</strong> Connect your own API key (Google Gemini, OpenAI, Anthropic, or Groq) for optional title and topic insights.</li>
+        <li><strong>Privacy by Design:</strong> All calculations run locally in your browser.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Frequently Asked Questions</h2>
+      
+      <div class="faq-item">
+        <p class="faq-q">Where is my AI API key stored?</p>
+        <p>Your API key is saved exclusively on your local machine via <code>chrome.storage.local</code> and is never transmitted to our servers.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">How do I activate or transfer my PRO license?</p>
+        <p>Open the extension settings panel, enter the email address and license token received after checkout, and click Activate. If you need to reset an activation, reach out via email.</p>
+      </div>
+    </section>
+
+    <section class="contact-box">
+      <h2>Support &amp; Feedback</h2>
+      <p style="margin-bottom: 0;">
+        Need help with installation, bug reports, or license activation? Contact us at 
+        <a href="mailto:dev.fluorine@gmail.com">dev.fluorine@gmail.com</a>. We typically respond within 1–2 business days.
+      </p>
+    </section>
+
+    <footer>
+      <span>© 2026 YT Outlier Radar</span>
+      <a href="https://github.io">Privacy Policy</a>
+    </footer>
+  </main>
+</body>
+</html>
