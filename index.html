@@ -121,13 +121,13 @@
     <h2>1. Local Processing &amp; No Data Collection of Browsing Activity</h2>
     <ul>
       <li><strong>Local Execution:</strong> All page parsing, outlier calculations, and interface modifications happen <strong>100% locally</strong> inside your browser.</li>
-      <li><strong>No Tracking:</strong> We do not collect, store, sell, or transmit your browsing history, personal messages, or YouTube viewing activity to our servers.</li>
+      <li><strong>No Tracking:</strong> We do not collect, store, sell, or transmit your browsing history, or YouTube viewing activity to our servers.</li>
     </ul>
 
     <h2>2. Bring Your Own Key (BYOK) &amp; Third-Party AI Providers</h2>
     <ul>
       <li><strong>API Keys:</strong> If you choose to use the AI analysis features, your personal API Key (Google Gemini, OpenAI, Anthropic, or Groq) is stored <strong>exclusively on your local device</strong> using <code>chrome.storage.local</code>. We never have access to your API keys.</li>
-      <li><strong>Direct Requests:</strong> When you trigger an AI analysis, the selected text (such as a video title or unread message snippet) is sent directly from your browser to the official API endpoint of the AI provider you configured. Please review the privacy policies of your chosen provider (Google, OpenAI, Anthropic, or Groq) regarding how they process API requests.</li>
+      <li><strong>Direct Requests:</strong> When you trigger an AI analysis, the selected text (such as a video title or channel metadata) is sent directly from your browser to the official API endpoint of the AI provider you configured. Please review the privacy policies of your chosen provider (Google, OpenAI, Anthropic, or Groq) regarding how they process API requests.</li>
     </ul>
 
     <h2>3. License Validation &amp; Payments</h2>
@@ -140,7 +140,7 @@
     <p>The extension requests only the minimum permissions necessary to function:</p>
     <ul>
       <li><code>storage</code>: To save your local preferences, API key, and license status on your device.</li>
-      <li><code>host_permissions</code>: Restricted strictly to the target website (<code>youtube.com</code> or <code>https://whatsapp.com</code>) and the official AI provider endpoints required to execute user-initiated requests.</li>
+      <li><code>host_permissions</code>: Restricted strictly to the target website (<code>youtube.com</code>) and the official AI provider endpoints required to execute user-initiated requests.</li>
     </ul>
 
     <h2>5. Data Deletion &amp; User Rights (LGPD / GDPR)</h2>
